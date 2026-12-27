@@ -1,0 +1,36 @@
+# SolidWorks temporary, lock, and backup files
+~$*
+*.SLDPRT.tmp
+*.SLDASM.tmp
+*.SLDDRW.tmp
+*.bak
+swxJRNL.swj
+*.swj
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Operating System
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.lnk
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary & Log files
+*.tmp
+*.temp
+*.log
